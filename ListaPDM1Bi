@@ -1,0 +1,252 @@
+Lista PDM – 3F
+Kaue Faria Messias da SiIva
+
+fun main() {
+    ex16()
+}
+1 ------------------------------------------------------------------------------------
+fun ex1(){
+    val idade = 16
+    val nome = "arthur"
+    val temCNH = false
+    val altura = 1.75
+    println("meu nome é $nome tenho $idade anos e $altura metros CNH $temCNH")
+}
+
+2 ------------------------------------------------------------------------------------
+fun ex2(){
+    val preco = 50.0
+    val precoComDesconto = preco - preco * 10/100
+    println("$precoComDesconto")
+}
+
+3 ------------------------------------------------------------------------------------
+fun ex3(){
+    var a = 10
+    var b = 5
+    var c = 0
+    println("valor A: $a | valor B: $b")
+    c = a
+    a = b
+    b = c
+    println("valor A: $a | valor B: $b")
+    
+}
+
+4 ------------------------------------------------------------------------------------
+fun ex4(){
+    val altura = 1.75
+    val peso = 75
+    val imc =  peso/(altura*altura)
+    val fimc = String.format("%.2f", imc)
+    println("$fimc")
+}
+
+5 ------------------------------------------------------------------------------------
+fun ex5(){
+    val n = 67
+    if (n % 2 == 0){
+        println("$n é par")
+    }else{
+        println("$n é impar")
+    }
+}
+
+6 ------------------------------------------------------------------------------------
+fun ex6(){
+    val idade = 19
+    if (idade >= 18){
+        println("é maior de idade")
+    }else{
+        println("nao é maior de idade")
+    }
+}
+
+7 ------------------------------------------------------------------------------------
+fun ex7(){
+    val nota = 4
+    if(nota >= 7){
+        println("aprovado")
+    }else if(nota >= 5 && nota < 7){
+        println("ta de rec")
+        
+    }else{
+        println("reprovado")
+    }
+}
+
+8 ------------------------------------------------------------------------------------
+fun ex8(){
+    val i = 43 
+    when (i) {
+	in 0..12 -> println("Criança")
+	in 13..17 -> println("Adolescente")
+	in 18..59 -> println("Adulto")
+	else -> println("Idoso")
+}
+}
+
+9 ------------------------------------------------------------------------------------
+fun ex9(){
+    val n = 67
+    if(n > 0){
+        println("positivo")
+    }else if(n < 0){
+        println("negativo")
+    }else{
+        println("é zero")
+    }
+   
+}
+
+10------------------------------------------------------------------------------------
+fun ex10(){
+    val x = 67
+    val y = 24
+    
+    if (x > y){
+        println("$x é maior")
+    }else if(y > x){
+        println("$y é maior")
+    }else{
+        println("são iguais")
+    }
+}
+
+11------------------------------------------------------------------------------------
+fun ex11(){
+    val a = 24
+    val b = 69
+    val c = 67
+    if (a > b && a > c){
+        println("$a é maior")
+    }else if(b > a && b > c){
+        println("$b é maior")
+    }else if(c > a && c > b){
+        println("$c é maior")
+    }else{
+        println("são iguais")
+    }
+}
+
+12------------------------------------------------------------------------------------
+fun ex12(){
+    val a = 5.0
+    val b = 10.0
+    val c = 15.0
+    val d = 'z'
+    when (d){
+        'a' -> println("desconto: $a%")
+        'b' -> println("desconto: $b%")
+        'c' -> println("desconto: $c%")
+        else -> println("sem desconto")
+    }
+}
+
+13------------------------------------------------------------------------------------
+fun ex13(){
+    val d = 6
+    when (d){
+        1 -> println("domingo")
+        2 -> println("segunda-feira")
+        3 -> println("terca-feira")
+        4 -> println("quarta-feira")
+        5 -> println("quinta-feira")
+        6 -> println("sexta-feira")
+        7 -> println("sabado")
+        else -> println("dia invalido")
+        
+    }
+}
+
+14------------------------------------------------------------------------------------
+fun ex14(){
+    val usuario = "kauechan"
+    val senha = 4321
+    if(usuario = "bernabeu" && senha = 1234){
+        println("acesso liberado")
+    }else{
+        println("acesso negado")
+    }
+}
+
+15------------------------------------------------------------------------------------
+fun ex15(){
+    val temCnh = true
+    val idade = 18
+    if(temCnh && idade >= 18){
+        println("pode dirigir")
+    }else{
+        println("nao pode dirigir")
+    }
+}
+
+16------------------------------------------------------------------------------------
+fun ex16(){
+    val ano = 2008
+    val ano = texto!!.toInt()
+    if(ano % 400 == 0){
+        println("Ano bissexto")
+    }else{
+        println("Ano nao bissexto")
+    }
+}
+
+17------------------------------------------------------------------------------------
+fun ex17(){
+    val a = readLine()!!.toDouble()
+    val b = readLine()!!.toDouble()
+    val c = readLine()!!.toDouble()
+    if (a + b > c && a + c > b && b + c > a) {
+        if (a == b && b == c) {
+            println("Equilátero")
+        } 
+        else if (a == b || a == c || b == c) {
+            println("Isósceles")
+        } 
+        else {
+            println("Escaleno")
+        }
+    } else {
+        println("Não forma triângulo")
+    }
+}
+
+18------------------------------------------------------------------------------------
+fun ex18(){
+    val valor = 300
+    val ep = true
+    if (valor >= 200 || ep == true){
+        println("Frete gratis")
+    }else {
+        println("Valor do frete é 19,90")
+    }
+}
+
+19------------------------------------------------------------------------------------
+fun ex19(){
+    val x = 65
+    val y = 59
+    val op = ""
+    when (op){
+        1 -> println(x + y "= &op")
+        2 -> println(x - y "= &op")
+        3 -> println(x * y "= &op")
+        4 -> println(x / y "= &op")
+    }
+}
+
+20------------------------------------------------------------------------------------
+fun ex20(){
+    val nome = kaue
+    val idade = 19
+    if (nome == ""){
+        println("Nome inválido")
+    }
+    if (idade < 18){
+        println("Cadastro não permitido")    
+    }else if (idade > 18 && idade <= 59){
+        println("Cadastro permitido")
+    }else if (idade >= 60){
+        println("Cadastro permitido + prioridade")
+}
